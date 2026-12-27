@@ -1,0 +1,4 @@
+interface:
+  display_name: "Particle Edit"
+  short_description: "Turn video clips into beat-cut particle montages"
+  default_prompt: "Use $particle-edit to turn my clips into a 16-second Override particle montage with a short preview and a 1080p MP4."
